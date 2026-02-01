@@ -1,0 +1,8 @@
+# NEVER commit plaintext secrets
+*.env
+*.secret
+*.key
+*.pem
+
+# Allow encrypted secrets
+!*.gpg
